@@ -1,0 +1,7 @@
+# Compiled binaries
+*.exe
+/sipsense
+
+# Never upload real VoIP captures, IPs or numbers
+*.pcap
+*.pcapng
